@@ -1,5 +1,5 @@
 # Hubert Map
-![Hubert](uploads/d8c8147148c522ba8fdc55594de5d095/Hubert.png)  
+
 1. [What Is Hubert Map?](#what-is-hubert-map)  
 2. [What Is Hubert Map For?](#what-is-hubert-map-for)  
 3. [What Problem Does Hubert Map Solve?](#what-problem-does-hubert-map-solve)  
