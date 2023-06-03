@@ -1,5 +1,5 @@
 # Hubert Map
-
+![Hubert](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/67c6ddb3-64af-480e-b17e-631c606ccba8)
 1. [What Is Hubert Map?](#what-is-hubert-map)  
 2. [What Is Hubert Map For?](#what-is-hubert-map-for)  
 3. [What Problem Does Hubert Map Solve?](#what-problem-does-hubert-map-solve)  
@@ -68,20 +68,23 @@ First of all you need to clone the project to your computer.
 ### how to use the app ?
 
 after starting the project you will be on the home page :  
-![image](uploads/0d0f9ceabaf7d0ce81e6c6c0fea928ec/image.png)
+![1](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/4d011ac6-88dd-4ce7-b7a1-cd5e28bd1959)
+
 
 first of all you can find your way by searching your departure and your arrival for example 
  here :  
-![image](uploads/a21e49087ab8f7f8ec5dc8ca79505951/image.png)
+![2](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/96d24914-3464-4ae0-bd8f-37006aa89f06)
+
 
 he will give you on your left the stations where to make a change as well as their name and you will also find your way on the map :
-![image](uploads/2d66ada1127e2b3c036e791af03f3499/image.png)
+![3](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/98b3fcdd-c0f0-4fbf-a8b2-5a635bce881f)
+
 
 you can also click on a station and add it as departure or arrival on the left panel :
-![image](uploads/7c0aadaa884c7e40e950d4530427f6b3/image.png)
+![4](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/b763cba1-8631-401f-85ea-1e8bbbe54e51)
 
 moreover you have access to all the train schedules that pass during the day just by clicking on a station!
-![image](uploads/7b0bca8b80f210e6d5cbcade10d1aaac/image.png)
+![5](https://github.com/wehddn/Projet-GenieLogicielAvance-2022-2023/assets/22870381/4eb244da-6093-48ba-a43e-b118e82cc3fb)
 
 
 have fun on our application and good road!
